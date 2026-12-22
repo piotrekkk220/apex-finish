@@ -1,0 +1,18 @@
+Porsche 911 Carrera 4S
+Model: Lionsharp Studios / Karol Miklas
+Original: https://sketchfab.com/3d-models/free-porsche-911-carrera-4s-d01b254483794de3819786d93e0e1ebf
+Downloaded from https://developer.playcanvas.com/assets/porsche-911-carrera-4s.glb
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+The rendering uses a reoriented and rescaled model, revised paint and glazing,
+a simulated worn finish, a hidden presentation plane and live studio lighting. These model adaptations are
+available under the same license. The underlying GLB file is unmodified.
+
+Studio Small 09 HDRI
+Sergej Majboroda / Poly Haven
+https://polyhaven.com/a/studio_small_09
+License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js loaders and utility modules: MIT, see ../three-LICENSE.txt.
+Draco WASM decoder: Apache 2.0, see Draco-LICENSE.txt.
+

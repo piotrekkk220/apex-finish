@@ -1,0 +1,15 @@
+Cabin geometry and textures: “Porsche 911 with interior” by n.brizitskaya.
+https://sketchfab.com/3d-models/porsche-911-with-interior-877b1bc1739f4a2bb65d62fd7ffd9f75
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+Intermediate Vettura adaptation by Antaurora, 2021 Porsche 911 Turbo S pack 1.0.1.
+https://vettura.staticgrove.net/en/vehicles/porsche/911-turbo-s
+The pack credits Antaurora for adjusted door geometry, new UVs and baked textures.
+This site uses the vehicle cabin, seats and surrounding shell. It converts the
+geometry to quantized glTF, resizes and repacks textures and supplies new lighting,
+material parameters, camera framing and a simulated dust and cleaning effect.
+
+Cabin lighting HDRI: Studio Wizja 03 by Grzegorz Wronkowski / Poly Haven.
+https://polyhaven.com/a/studio_wizja_03
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+The ambient occlusion map is extracted from the Vettura LabPBR cabin texture.

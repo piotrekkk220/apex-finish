@@ -1,0 +1,46 @@
+# Apex Finish
+
+A detailing studio demo where visitors choose a service by pointing at a Porsche 911 or opening the service list.
+
+## Live demo
+
+[Open in LocalWP](http://varimutos.local/) · Requires the matching local site. The screenshots below work directly on GitHub.
+
+## Technologies
+
+WordPress · PHP · JavaScript · Three.js · CSS
+
+## Features
+
+- Interior and exterior 3D views
+- Selectable service hotspots and linked descriptions
+- Project gallery and pricing
+
+## Technical challenge
+
+Service labels change more often than model coordinates. A stable key in the [PHP catalogue](inc/content/services.php) connects each entry to [its hotspot](assets/js/main.js). The model and the list can share a selection even when the editor changes the copy.
+
+## Screenshots
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Apex Finish desktop](docs/desktop.jpg) | <img src="docs/mobile.jpg" width="220" alt="Apex Finish mobile"> |
+
+## Performance
+
+- [ ] Lighthouse — add a dated screenshot with the URL and device profile.
+- [ ] PageSpeed Insights — add the measurement date, public URL and mobile and desktop screenshots.
+
+## Installation
+
+Start with a local WordPress installation. Place the theme files under `wp-content/themes` and activate the theme after setup. Use the folder `apex-finish`. No additional plugin is required. Serve the model, HDR and decoder files from the same origin. Keep the model attribution and license files under [assets/vendor](assets/vendor/). The contact controls are for demonstration only.
+
+The repository excludes the database, user uploads, credentials and site configuration. See [MEDIA.txt](MEDIA.txt) for media omitted from this source package. Supply licensed replacements at those paths to reproduce the populated demo.
+
+## Manual check
+
+Select paint correction, switch to the cabin, return to the exterior and check the matching service description.
+
+## Author
+
+[Piotr Okonek](https://github.com/piotrekkk220)
