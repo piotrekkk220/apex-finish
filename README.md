@@ -26,6 +26,12 @@ Service labels change more often than model coordinates. A stable key in the [PH
 | --- | --- |
 | ![Apex Finish desktop](docs/desktop.jpg) | <img src="docs/mobile.jpg" width="220" alt="Apex Finish mobile"> |
 
+## Technical SEO
+
+The [metadata module](inc/seo/metadata.php) sets the Polish language, description, canonical URL, Open Graph preview and WebPage schema. The sitemap lists the landing page and omits WordPress sample content.
+
+Indexing is enabled by default and respects WordPress reading settings. For a public demo with fictional details, disable indexing in **Appearance → Customize → Site Identity**. Check the robots tag and `/wp-sitemap.xml` after switching modes.
+
 ## Performance
 
 - [ ] Lighthouse — add a dated screenshot with the URL and device profile.
