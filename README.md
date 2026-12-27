@@ -4,7 +4,7 @@ A detailing studio demo where visitors choose a service by pointing at a Porsche
 
 ## Live demo
 
-[Open the public demo](https://zevoristudio.pl/realizacje/pracownia-lakieru/) · [Screenshots](#screenshots)
+[Open the public demo](https://apexfinish.zevoristudio.pl/) · [Screenshots](#screenshots)
 
 Use the service list or select a point on the car to change the view.
 
@@ -36,14 +36,23 @@ Indexing is enabled by default and respects WordPress reading settings. For a pu
 
 ## Performance
 
-Lighthouse 13.9.1 · 27 December 2026 · [Public demo](https://zevoristudio.pl/realizacje/pracownia-lakieru/)
+[Demo homepage](https://apexfinish.zevoristudio.pl/) · 27 December 2026
 
-| Device | Performance | Accessibility | Best practices | SEO | LCP | CLS | PageSpeed performance |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Mobile | 60 | 100 | 100 | 66 | 2.3 s | 0.003 | [68/100](https://pagespeed.web.dev/analysis/https-zevoristudio-pl-realizacje-pracownia-lakieru/9ilkbgr3okd8xaokpx1ycf?form_factor=mobile) |
-| Desktop | 62 | 100 | 100 | 66 | 0.5 s | 0.01 | [67/100](https://pagespeed.web.dev/analysis/https-zevoristudio-pl-realizacje-pracownia-lakieru/9ilkbgr3okd8xaokpx1ycf?form_factor=desktop) |
+### Google PageSpeed Insights
 
-The last column links to separate Google PageSpeed Insights lab runs. All other columns come from one Lighthouse CLI run per device profile. The demo uses `noindex`, which affects the SEO score. These measurements describe the demo homepage and can vary between runs.
+| Report | Performance | Accessibility | Best practices | SEO |
+| --- | ---: | ---: | ---: | ---: |
+| [Mobile](https://pagespeed.web.dev/analysis/https-apexfinish-zevoristudio-pl/3xk8d12kttbp1tu808buyp?form_factor=mobile) | 99 | 100 | 100 | 100 |
+| [Desktop](https://pagespeed.web.dev/analysis/https-apexfinish-zevoristudio-pl/3xk8d12kttbp1tu808buyp?form_factor=desktop) | 100 | 100 | 100 | 100 |
+
+### Lighthouse CLI 13.9.1
+
+| Device | Performance | Accessibility | Best practices | SEO | LCP | CLS |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mobile | 83 | 100 | 100 | 100 | 2.0 s | 0 |
+| Desktop | 100 | 100 | 100 | 100 | 0.5 s | 0.007 |
+
+Each tool measured the public homepage separately, one site at a time. These lab scores can vary with the test environment and network conditions.
 
 ## Installation
 
