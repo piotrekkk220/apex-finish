@@ -1,5 +1,1 @@
-document.addEventListener('click', (event) => {
-  if (!event.target.closest('[data-demo]')) return;
-  event.preventDefault();
-  window.alert('Wersja demonstracyjna. Dane są fikcyjne, kontakt i rezerwacje są wyłączone.');
-});
+document.addEventListener("click",e=>{if(!e.target.closest("[data-demo]"))return;e.preventDefault();window.alert("Wersja demonstracyjna. Dane są fikcyjne, kontakt i rezerwacje są wyłączone.")});

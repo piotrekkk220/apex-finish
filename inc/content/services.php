@@ -7,21 +7,21 @@ return [
         'summary' => 'Mniej mikrorys i większy połysk',
         'description' =>
             'Polerowanie zmniejsza widoczność mikrorys i przywraca lakierowi głębię koloru oraz połysk.',
-        'photo' => 'Polerowanie niebieskiego lakieru',
+        'photo' => 'Polerowanie czarnego lakieru',
     ],
     'protect' => [
         'title' => 'Powłoki ceramiczne',
         'summary' => 'Ochrona lakieru i łatwiejsze mycie',
         'description' =>
             'Powłoka ceramiczna utrudnia przywieranie zabrudzeń, ułatwia mycie i podkreśla połysk lakieru.',
-        'photo' => 'Nakładanie powłoki ceramicznej na niebieski lakier',
+        'photo' => 'Spłukiwanie nadwozia samochodu',
     ],
     'interior' => [
         'title' => 'Detailing wnętrza',
         'summary' => 'Czyszczenie i pielęgnacja kabiny',
         'description' =>
             'Dokładne czyszczenie wnętrza obejmuje tapicerkę, elementy wykończenia oraz miejsca, do których trudno dotrzeć podczas zwykłego sprzątania.',
-        'photo' => 'Czyszczenie skórzanej tapicerki',
+        'photo' => 'Czyszczenie deski rozdzielczej',
     ],
     'ppf' => [
         'title' => 'Folie ochronne PPF',

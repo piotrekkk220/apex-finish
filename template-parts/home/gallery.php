@@ -1,7 +1,7 @@
 <section class="work-section" id="realizacje" aria-labelledby="work-title">
     <div class="page-width">
         <header class="section-heading">
-            <h2 id="work-title">Realizacje<span>.</span></h2>
+            <h2 id="work-title">Galeria<span>.</span></h2>
             <a class="studio-link social-link instagram" href="#kontakt" data-demo>Więcej na Instagramie
                 <svg
                     class="studio-icon"
@@ -23,17 +23,17 @@
                 class="work-card"
                 href="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/007.webp"
                 data-project
-                aria-label="Powiększ zdjęcie – Granatowe coupé"
+                aria-label="Powiększ zdjęcie – Mycie nadwozia"
             >
                 <div class="work-image">
                     <img
                         src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/007.webp"
                         srcset="
                             <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/small-007.webp 420w,
-                            <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/007.webp       600w
+                            <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/007.webp 900w
                         "
                         sizes="(max-width: 460px) 90vw, 600px"
-                        alt="Granatowe coupé w studiu"
+                        alt="Czarne auto pokryte pianą"
                         width="600"
                         height="500"
                         loading="lazy"
@@ -41,7 +41,7 @@
                     />
                 </div>
                 <span class="work-caption"
-                    ><strong>Granatowe coupé</strong><span><svg
+                    ><strong>Mycie nadwozia</strong><span><svg
                             class="studio-icon"
                             viewBox="0 0 24 24"
                             fill="none"
@@ -58,17 +58,17 @@
                 class="work-card"
                 href="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/024.webp"
                 data-project
-                aria-label="Powiększ zdjęcie – Srebrny sedan"
+                aria-label="Powiększ zdjęcie – Wnętrze auta"
             >
                 <div class="work-image">
                     <img
                         src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/024.webp"
                         srcset="
                             <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/small-024.webp 420w,
-                            <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/024.webp       600w
+                            <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/024.webp 960w
                         "
                         sizes="(max-width: 460px) 90vw, 600px"
-                        alt="Srebrny sedan w studiu"
+                        alt="Wnętrze samochodu z czarną skórzaną tapicerką"
                         width="600"
                         height="500"
                         loading="lazy"
@@ -76,7 +76,7 @@
                     />
                 </div>
                 <span class="work-caption"
-                    ><strong>Srebrny sedan</strong><span><svg
+                    ><strong>Wnętrze auta</strong><span><svg
                             class="studio-icon"
                             viewBox="0 0 24 24"
                             fill="none"
@@ -93,17 +93,17 @@
                 class="work-card"
                 href="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/016.webp"
                 data-project
-                aria-label="Powiększ zdjęcie – Żółte coupé"
+                aria-label="Powiększ zdjęcie – Korekta lakieru"
             >
                 <div class="work-image">
                     <img
                         src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/016.webp"
                         srcset="
                             <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/small-016.webp 420w,
-                            <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/016.webp       600w
+                            <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/016.webp 960w
                         "
                         sizes="(max-width: 460px) 90vw, 600px"
-                        alt="Żółty samochód sportowy"
+                        alt="Polerowanie czarnego lakieru maszyną"
                         width="600"
                         height="500"
                         loading="lazy"
@@ -111,7 +111,7 @@
                     />
                 </div>
                 <span class="work-caption"
-                    ><strong>Żółte coupé</strong><span><svg
+                    ><strong>Korekta lakieru</strong><span><svg
                             class="studio-icon"
                             viewBox="0 0 24 24"
                             fill="none"
@@ -128,17 +128,17 @@
                 class="work-card"
                 href="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/025.webp"
                 data-project
-                aria-label="Powiększ zdjęcie – Zielone nadwozie"
+                aria-label="Powiększ zdjęcie – Porsche w garażu"
             >
                 <div class="work-image">
                     <img
                         src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/025.webp"
                         srcset="
                             <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/small-025.webp 420w,
-                            <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/025.webp       600w
+                            <?php echo esc_url(get_theme_file_uri('assets')); ?>/images/projects/025.webp 900w
                         "
                         sizes="(max-width: 460px) 90vw, 600px"
-                        alt="Refleksy światła na zielonym lakierze"
+                        alt="Jasne Porsche w garażu"
                         width="600"
                         height="500"
                         loading="lazy"
@@ -146,7 +146,7 @@
                     />
                 </div>
                 <span class="work-caption"
-                    ><strong>Zielone nadwozie</strong><span><svg
+                    ><strong>Porsche w garażu</strong><span><svg
                             class="studio-icon"
                             viewBox="0 0 24 24"
                             fill="none"

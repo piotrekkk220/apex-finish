@@ -43,7 +43,7 @@
     <form method="dialog">
         <button class="project-close" type="submit" aria-label="Zamknij zdjęcie">×</button>
     </form>
-    <img alt="" />
+    <span class="project-image-slot"></span>
     <p class="project-label"></p>
 </dialog>
 <dialog id="studio-dialog" aria-labelledby="dialog-title">

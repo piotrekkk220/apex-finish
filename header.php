@@ -24,11 +24,11 @@
         </a>
         <nav class="site-nav" aria-label="Menu główne">
             <a href="#uslugi">Usługi</a>
-            <a href="#realizacje">Realizacje</a>
+            <a href="#realizacje">Galeria</a>
             <a href="#opinie">Opinie</a>
-            <a href="#wycena" data-dialog>Cennik</a>
+            <a href="#kontakt" data-dialog="quote" aria-haspopup="dialog">Wycena</a>
             <a href="#kontakt">Kontakt</a>
         </nav>
-        <a class="quote" href="#wycena" data-dialog>Zapytaj o wycenę</a>
+        <a class="quote" href="#kontakt" data-dialog="quote" aria-haspopup="dialog">Zapytaj o wycenę</a>
     </div>
 </header>

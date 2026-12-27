@@ -16,3 +16,6 @@ assets/images/projects/small-007.webp
 assets/images/projects/small-016.webp
 assets/images/projects/small-024.webp
 assets/images/projects/small-025.webp
+assets/images/kabina.webp
+assets/images/ochrona.webp
+assets/images/polerowanie.webp

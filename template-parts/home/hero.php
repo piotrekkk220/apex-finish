@@ -4,8 +4,8 @@
             <img
                 class="hero-poster"
                 src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/brand/hero-still.webp"
-                width="1260"
-                height="709"
+                width="1800"
+                height="1200"
                 alt=""
                 fetchpriority="high"
             />
